@@ -30,8 +30,10 @@ links.querySelectorAll("a").forEach((a) =>
 // --- Editable pricing config -----------------------------------
 // Base service price per make (full synthetic + OEM filter + labor)
 const SERVICE_PRICES = {
-  mini: 139,
-  landrover: 229,
+  mini: 119,
+  audi: 149,
+  landrover: 199,
+  porsche: 299,
 };
 const FREE_MILES = 15;        // travel free within this radius
 const PER_MILE = 1.5;         // $ per mile beyond FREE_MILES
